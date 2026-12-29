@@ -3,6 +3,9 @@ import { BookOpen, Brain, Check, ChevronRight, Clock3, FileText, FolderOpen, Glo
 import * as pdfjsLib from 'pdfjs-dist';
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl;
+import { useState } from 'react'; // If useState is already imported, do not add it twice.
+import { ThemeToggle, UpcomingExamCard, ExamCalendarModal } from './StudyTools';
+import ScoreEstimator from './ScoreEstimator';
 
 type Category = 'General Awareness'|'Financial Awareness'|'Computer Knowledge';
 type Question = {question:string; options:string[]; answer:number; explanation:string; topic:string};
